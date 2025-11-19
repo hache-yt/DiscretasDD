@@ -1,1 +1,1 @@
-print("Tercer inento, este archivo esta conectado con git y github")
+print("Tercer intento, este archivo esta conectado con git y github ++++++++*")
